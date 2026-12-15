@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://open.spotify.com/user/31p6ly7epnpsoyt7yxod5l3wyosm" title="Spotify"><img src="assets/spotify.svg" width="32%" alt="Perfil de Lucas en Spotify" /></a>
   <a href="https://www.instagram.com/lucasdavidmv/" title="Instagram"><img src="assets/instagram.svg" width="32%" alt="Perfil de Lucas en Instagram" /></a>
+  <a href="https://discord.com/users/1348128888257118228" title="Discord"><img src="https://img.shields.io/badge/Discord-141216?style=for-the-badge&amp;logo=discord&amp;logoColor=8992FF" width="30%" alt="Perfil de Lucas en Discord" /></a>
 </p>
 
 <p align="center">
