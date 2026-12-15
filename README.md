@@ -9,20 +9,17 @@
 </p>
 
 <p align="center">
-  Estudio <strong>Ingeniería de Software</strong> en la Universidad de Cartagena.<br />
-  Trabajo con <strong>Java y Spring Boot</strong> en el backend y con <strong>Kotlin</strong> en Android.<br />
-  Me gusta entender cómo llega una canción del servidor a mis audífonos cuando pulso <em>Reproducir</em>.
+  Hola soy Lucas tengo 18 años, soy desarrollador full stak actualmente estudio <strong>Ingeniería de Software</strong> en la Universidad de Cartagena.<br />
+  Trabajo con <strong>Java y Spring Boot y otras tecnologias 
 </p>
 
 ## Proyectos
 
-**[Oceans ↗](https://github.com/scarletNexusprograming/Music-Project/tree/main)** &nbsp; `Kotlin` `Jetpack Compose` `Media3`
+**[Oceans ↗](https://github.com/moreno1922009-rgb/Music-Project)** &nbsp; `Kotlin` `Jetpack Compose` `Media3`
 
 Colaboro en un reproductor para Android que permite buscar canciones, reordenar la cola y seguir la letra al ritmo de la música.
 
-**API para colegios** &nbsp; `Java` `Spring Boot` `MySQL`
 
-Desarrollo una API REST para registrar estudiantes y gestionar sus notas. La API evita que dos estudiantes compartan el mismo correo o número de identificación.
 
 ## Tecnologías y herramientas
 
